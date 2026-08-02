@@ -1,0 +1,11 @@
+{
+  "name": "primer-pr-practica",
+  "version": "1.0.0",
+  "description": "Repo de practica para aprender el flujo de Pull Requests en GitHub",
+  "main": "src/convert.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
